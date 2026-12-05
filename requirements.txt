@@ -1,0 +1,4 @@
+pyaudiowpatch>=0.2.12
+lameenc>=1.7
+soco>=0.30
+numpy>=1.24
